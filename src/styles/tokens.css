@@ -1,0 +1,44 @@
+:root {
+  --bg-canvas: #faf6ee;
+  --bg-surface: #ffffff;
+  --bg-inset: #f1eae0;
+  --text-primary: #1b2230;
+  --text-secondary: #4a5568;
+  --border-strong: #1b2230;
+  --border-subtle: #707a8a;
+  --core-teal: #0f5c53;
+  --core-teal-ink: #ffffff;
+  --core-rust: #b44318;
+  --core-rust-ink: #ffffff;
+  --accent-amber: #f59e0b;
+  --accent-amber-ink: #1b2230;
+  --focus-ring: #0f5c53;
+  --shadow-offset: 4px 4px 0 #1b2230;
+  --shadow-sm: 2px 2px 0 #1b2230;
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --radius-card: 14px;
+  --radius-control: 10px;
+  --radius-stamp: 6px;
+}
+
+[data-theme="dark"] {
+  --bg-canvas: #131822;
+  --bg-surface: #1d2433;
+  --bg-inset: #263042;
+  --text-primary: #f7f3ea;
+  --text-secondary: #c2c9d6;
+  --border-strong: #f7f3ea;
+  --border-subtle: #7e8b9f;
+  --core-teal: #4fd1c5;
+  --core-teal-ink: #131822;
+  --core-rust: #f6ad55;
+  --core-rust-ink: #131822;
+  --accent-amber: #fbbf24;
+  --accent-amber-ink: #131822;
+  --focus-ring: #fbbf24;
+  --shadow-offset: 4px 4px 0 #070a10;
+  --shadow-sm: 2px 2px 0 #070a10;
+}
